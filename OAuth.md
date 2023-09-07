@@ -8,6 +8,26 @@ Jiary에서 유저의 Google Docs에 접근하기 위해서는, 유저가 Google
 
 <br/>
 
+## 용어 설명
+
+### 1. Resource Owner
+
+리소스 오너는 유저입니다. Jiary 서비스를 사용하는 사람을 말합니다. 용어에서 말하는 Resource란, 예를 들어 Google Drive의 리소스를 말하는데, 유저가 미리 만들어둔 문서일 수도 있고, 앞으로 우리 서비스를 통해 만든 문서일 수도 있습니다.
+
+### 2. Resouce Server
+
+리소스 서버는 provider의 서버입니다. Google, Facebook, Twitter등 기업에 Jiary 어플리케이션이 접근해서 Resouce를 가져와야 하는 것을 생각하면 됩니다.
+
+### 3. client
+
+클라이언트는 우리가 만든 어플리케이션입니다. Resouce Owner를 대신해서 Resouce Server에 접근해 리소스를 가져오고 표현할 수 있습니다. 웹 어플리케이션이 될 수도 있고, 데스크톱 어플리케이션일 수 있고, 모바일 어플리케이션이 될 수 있습니다.
+
+#### 4. Authorization Server
+
+인가 서버는 Resouce Server와 마찬가지로 provider의 서버입니다. 단, Resouce Server는 '리소스'를 내려주는 서버이며, Authorization Server는 단순히 인증 및 인가만을 담당합니다. Google Drive, Google Docs, Google Calendar 등의 API의 Resource를 사용할 수 있습니다.
+
+<br/>
+
 ## 프로세스
 
 ### 로그인 과정
