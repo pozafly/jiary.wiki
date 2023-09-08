@@ -6,6 +6,8 @@ Compound Component Pattern은 하나의 컴포넌트를 여러 개의 컴포넌�
 
 Dropdown은 여러 곳에서 사용될 수 있으며 대상 Element를 클릭하면 하단에 생성 되고 외부를 클릭하면 닫히는 공통적인 기능을 갖습니다. 하지만, Dropdown 내부에 들어가는 요소는 다를 수 있습니다. 따라서 Compound Component Pattern을 이용해 작성하는 것이 좋겠다고 생각해 구현했습니다.
 
+<br/>
+
 ## 사용 예시
 
 ```jsx
@@ -31,6 +33,8 @@ Dropdown은 여러 곳에서 사용될 수 있으며 대상 Element를 클릭하
   </Dropdown.List>
 </Dropdown>
 ```
+
+<br/>
 
 ## 컴포넌트 역할
 
