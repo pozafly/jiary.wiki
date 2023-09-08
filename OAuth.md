@@ -4,7 +4,7 @@ Jiary 프로젝트는 Google Docs를 사용해서 유저의 서비스를 제공�
 
 Jiary에서 유저의 Google Docs에 접근하기 위해서는, 유저가 Google에 로그인이 되어 인증을 받은 상태여야 했습니다. 따라서, 인가된 서비스인 Google Docs API를 사용하기 위해 OAuth 인증이 필요합니다.
 
-> OAuth는 다양한 플랫폼 환경에서 권한 부여를 위한 표준 프로토콜. OAuth이 만들어진 목적은 인증에 있습니다. 흔히 웹 어플리케이션에서 소셜 로그인 방식으로 로그인을 한다고 하면 OAuth 프로토콜을 사용해 Google, Facebook, Twitter 등의 서버에 규약에 맞게 요청하면 로그인 및 api 요청을 쉽게 할 수 있도록 합니다.
+또한 추가적으로 Refresh Token을 도입해, 토큰이 만료되면 `Axios Interceptor`에서 다시 백엔드로 요청을 보내고, 백엔드에서 인증 서버로 새로운 토큰을 받아올 수 있도록하는 작업이 필요합니다.
 
 <br/>
 
@@ -22,7 +22,7 @@ Jiary에서 유저의 Google Docs에 접근하기 위해서는, 유저가 Google
 
 클라이언트는 우리가 만든 어플리케이션입니다. Resouce Owner를 대신해서 Resouce Server에 접근해 리소스를 가져오고 표현할 수 있습니다. 웹 어플리케이션이 될 수도 있고, 데스크톱 어플리케이션일 수 있고, 모바일 어플리케이션이 될 수 있습니다.
 
-#### 4. Authorization Server
+### 4. Authorization Server
 
 인가 서버는 Resouce Server와 마찬가지로 provider의 서버입니다. 단, Resouce Server는 '리소스'를 내려주는 서버이며, Authorization Server는 단순히 인증 및 인가만을 담당합니다. Google Drive, Google Docs, Google Calendar 등의 API의 Resource를 사용할 수 있습니다.
 
